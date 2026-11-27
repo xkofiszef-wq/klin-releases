@@ -21,6 +21,22 @@ Klin signs in with your own Microsoft account through the official Microsoft dev
 
 ## Download
 
-Releases will be published on the [Releases](../../releases) page of this repository.
+Download `Klin-setup.exe` from the newest release on the [Releases](../../releases) page and run it. Klin updates itself after that.
+
+Windows may show a blue SmartScreen window the first time, because the installer is not code signed yet. Choose **More info**, then **Run anyway**.
+
+## Verify the download
+
+Every release lists the SHA-256 fingerprint of `Klin-setup.exe` and a link to its VirusTotal scan. To check the file you downloaded, run this in PowerShell in the folder with the file:
+
+```powershell
+(Get-FileHash .\Klin-setup.exe).Hash
+```
+
+It should print the same value as the release (letter case does not matter). If it differs, do not run the file.
+
+## Sprawdzenie pliku (PL)
+
+Przy każdym wydaniu jest odcisk SHA-256 pliku `Klin-setup.exe` i link do skanu w VirusTotal. Żeby sprawdzić pobrany plik, uruchom powyższe polecenie w PowerShellu w folderze z plikiem. Wynik musi być taki sam jak w opisie wydania (wielkość liter nie ma znaczenia). Jeśli się różni, nie uruchamiaj pliku.
 
 Klin is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.
